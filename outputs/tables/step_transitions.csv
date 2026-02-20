@@ -1,0 +1,4 @@
+transition,conversion
+View -> ATC,0.10939374562284948
+ATC -> Checkout,0.4578678026953889
+Checkout -> Purchase,0.4383561643835616
